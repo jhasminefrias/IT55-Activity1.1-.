@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> My First Webpage</title>
+	<meta charset="UTF-8">
+    <meta name="description" content="This is my first HTML page.">
+    <meta name="keywords" content="HTML, beginner, web development">
+    <meta name="author" content="Jhasmine Frias">
+    <style>
+        body {font-family: Arial; background-color: pink;}
+        h1 {text-align: center; color: 2c3e50}
+        p {text-align: center; line-height: 1.5;}
+        .highlight {background-color: rgb(196, 147, 196);}
+    </style>
+    <script>
+        function greet() {
+            alert("Hello! Welcome to my page.")
+        }
+    </script>
+</head>
+<body onload="greet()">
+    <h1>Welcome to my First Webpage</h1>
+    <p>This is <b>my </b> website, and you're going to know <i> more </i> about me.</p>
+    <p class="highlight"> This paragraph is highlighted using CSS.</p>
+    <h2> My Favorite TV Series</h2>
+    <ul> 
+        <li> My Dearest</li>
+        <li> Outer Banks </li>
+        <li> Reply 1988</li>
+        <li> K2 </li>
+    </ul>
+
+    <h2>My Morning Routine </h2>
+    <ol>
+        <li>Wake up</li>
+        <li>Get CP and watch tiktok for 10 minutes</li>
+        <li>Prepare clothes</li>
+        <li>Shower for 15-20 minutes</li>
+        <li>Check group chats for updates</li>
+        <li>Skul na dayon</li>
+    </ol>
+    <!--The above list show unordered and ordered lists-->
+    <p>Visit my Facebook Page <a href="https://www.facebook.com/jhasmine.sanchezfrias.1" target="_blank"> Jhasmine Frias</a>  for more info</p>
+
+    <h2> My Favorite Song </h2>
+    <audio controls>
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <h2>My Favorite Music Video </h2>
+    <video width="400" height="300" controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <h2> My Favorite Picture </h2>
+    <img src="butterfly.jpg" alt="A pink butterfly" width="400">
+
+    <div style="border: 1px solid 000; padding: 10px; margin-top:10px;">
+        <p> This is a block container using <span style="color: red;"> div</span> and <span style="font-weight: bold;">span</span> elements. </p>
+    </div>
+
+    <h2>Class Schedule</h2>
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Day</th>
+            <th>Subject</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>Data Structures and Algorithm</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td>Fundamentals of Newtworking</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>Computer Architecture</td>
+        </tr>
+        <tr>
+            <td>Thursday</td>
+            <td>Computer Programming 3</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>Web System</td>
+        </tr>
+    </table>
+
+    <h2>Contact Me</h2>
+    <form>
+        <label for="name">Name: </label>
+        <input type="text" id="name" name="name"> <br><br>
+
+        <label for="email">Email: </label>
+        <input type="email" id="name" name="email"> <br><br>
+
+        <label for="message">Message: </label><br>
+        <textarea id="message" name="message"></textarea><br><br>
+
+        <input type="submit" value="Send">
+    </form>
+</body>
+</html>
